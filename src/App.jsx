@@ -49,7 +49,7 @@ export default function App() {
     <>
       <nav className="nav">
         <a href="#top" className="logo">
-          <img src="../assets/philips_portfolio.png" />
+          <img src="/philips_portfolio.png" />
         </a>
         <div>
           <a href="#work">Work</a><a href="#skills">Skills</a>
