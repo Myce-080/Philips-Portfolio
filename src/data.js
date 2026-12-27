@@ -3,7 +3,7 @@ export const me = {
   name: "Ezemba Philips Kenechi",
   email: "philipezemba080@gmail.com",
   linkedin: "https://www.linkedin.com/in/philips-ezemba-553408325",
-  github: "https://github.com/Myce-080"
+  github: "https://github.com/Myce-080",
   cv: "/Ezemba-Philips-CV.pdf",
 };
 
