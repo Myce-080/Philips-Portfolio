@@ -94,6 +94,7 @@ export default function App() {
           <div className="cta">
             <a className="btn primary" href={`mailto:${me.email}`}>{me.email}</a>
             <a className="btn" href={me.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a>
+            <a className="btn" href={me.github} target="_blank" rel="noreferrer">Github ↗</a>
           </div>
         </Section>
       </main>
